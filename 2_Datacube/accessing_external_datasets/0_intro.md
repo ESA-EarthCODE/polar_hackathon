@@ -7,5 +7,5 @@ These short examples show how to bring external datasets into the Antarctic data
 
 More data access tutorials are also available through the hackathon workspace:
 
-- [CDSE data access examples](https://workspace.polar-hackathon.hub-otc-sc.eox.at/eoxhub_example_explorer)
-- [CCI data access examples](https://workspace.polar-hackathon.hub-otc-sc.eox.at/cci_example_explorer)
+- [CDSE data access examples](https://workspace.earthcode-hackathon.hub-cf.eox.at//eoxhub_example_explorer)
+- [CCI data access examples](https://workspace.earthcode-hackathon.hub-cf.eox.at//cci_example_explorer)

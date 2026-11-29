@@ -6,7 +6,7 @@ Please add your hackathon work under `5_Hackathon_Code/`.
 
 Start by opening the hackathon repository with the workspace git-puller link. This will clone the repository for you if it is not already available in your workspace:
 
-https://workspace.polar-hackathon.hub-otc-sc.eox.at/hub/user-redirect/git-pull?repo=https%3A%2F%2Fgithub.com%2FESA-EarthCODE%2Fpolar_hackathon&urlpath=lab%2Ftree%2Fpolar_hackathon%2F0_Introduction%2Fintro.ipynb&branch=main
+https://workspace.earthcode-hackathon.hub-cf.eox.at//hub/user-redirect/git-pull?repo=https%3A%2F%2Fgithub.com%2FESA-EarthCODE%2Fpolar_hackathon&urlpath=lab%2Ftree%2Fpolar_hackathon%2F0_Introduction%2Fintro.ipynb&branch=main
 
 The main hackathon repository is:
 
