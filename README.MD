@@ -57,7 +57,7 @@ Published GeoZarr stores:
 2. You can see how we combined the presented from the .combine notebook. Primarily we used `nearest-neighbour` interpolation. The goal was to provide single access to all the data in one place. You can use that notebook to combine the different raw datasets.
 3. You can see how to carry larger-scale analysis efficiently in the large_area_processing notebook.
 
-You can see a visualisation of the data in eodash: https://esa-earthcode.github.io/polar-science-cluster-dashboard/
+You can see a visualisation of the data in eodash: https://esa-earthcode.github.io/earthcode-dashboard/explore/?indicator=antarctica_cube&x=15.0000&y=38.5544&z=4.2955&datetime=2023-03-01&template=expert
 
 
 
